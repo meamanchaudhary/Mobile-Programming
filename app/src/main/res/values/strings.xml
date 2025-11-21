@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">mobile programming</string>
+    <string-array name="country_list">
+        <item>nepal</item>
+        <item>india</item>
+        <item>chine</item>
+        <item>bhutan</item>
+        <item> srilanka</item>
+    </string-array>
+</resources>
