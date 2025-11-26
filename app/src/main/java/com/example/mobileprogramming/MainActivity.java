@@ -15,7 +15,6 @@ import android.widget.ToggleButton;
 
 import org.w3c.dom.Text;
 
-
 public class MainActivity extends AppCompatActivity {
 //    private int counter = 0;
 //    private TextView tvCounter;
@@ -66,21 +65,24 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        mainLayout = findViewById(R.id.mainLayout);
+//        mainLayout = findViewById(R.id.mainLayout);
 
-        toggleButton = findViewById(R.id.togglebutton);
-        mainLayout = findViewById(R.id.mainLayout);
-        textView = findViewById(R.id.textView);
-        toggleButton.setOnCheckedChangeListener((buttonView, isChecked) -> {
-            if(isChecked){
-                mainLayout.setBackgroundColor(getResources().getColor(android.R.color.black));
-                textView.setTextColor(getResources().getColor(android.R.color.white));
-            }
-            else {
-                mainLayout.setBackgroundColor(getResources().getColor(android.R.color.white));
-                textView.setTextColor(getResources().getColor(android.R.color.black));
-            }
-        });
+        getSupportFragmentManager().beginTransaction().replace(R.id.fragmentContainer, new MessageFragment()).commit();
+
+
+//        toggleButton = findViewById(R.id.togglebutton);
+//        mainLayout = findViewById(R.id.mainLayout);
+//        textView = findViewById(R.id.textView);
+//        toggleButton.setOnCheckedChangeListener((buttonView, isChecked) -> {
+//            if(isChecked){
+//                mainLayout.setBackgroundColor(getResources().getColor(android.R.color.black));
+//                textView.setTextColor(getResources().getColor(android.R.color.white));
+//            }
+//            else {
+//                mainLayout.setBackgroundColor(getResources().getColor(android.R.color.white));
+//                textView.setTextColor(getResources().getColor(android.R.color.black));
+//            }
+//        });
     }
 
         //bw = findViewById(R.id.bw);

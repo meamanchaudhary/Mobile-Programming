@@ -26,19 +26,19 @@
 <!--        android:onClick="openSecondActivity"-->
 <!--        />-->
 
-    <ToggleButton
-        android:id="@+id/togglebutton"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textOn="Light"
-        android:textOff="Dark"
-        />
-    <TextView
-        android:id="@+id/textView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hellow  Change"
-        />
+<!--    <ToggleButton-->
+<!--        android:id="@+id/togglebutton"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:textOn="Light"-->
+<!--        android:textOff="Dark"-->
+<!--        />-->
+<!--    <TextView-->
+<!--        android:id="@+id/textView"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Hellow  Change"-->
+<!--        />-->
 
 
 
@@ -55,5 +55,17 @@
 <!--        android:layout_height="wrap_content"-->
 <!--        android:text="Change"-->
 <!--        android:onClick="openSecondActivity"/>-->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        />
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
 
 </LinearLayout>
